@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>달무리 — 1996 수사반 사건일지</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0d0b0a; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; outline: none; }
+  #boot { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+          color: #cdb98c; font: 14px sans-serif; pointer-events: none; }
+</style>
+</head>
+<body>
+<canvas id="screen" tabindex="0"></canvas>
+<div id="boot">불러오는 중…</div>
+<noscript><p style="color:#cdb98c;text-align:center">이 게임은 JavaScript가 필요합니다.</p></noscript>
+
+<!-- 엔진 -->
+<script src="src/engine/core.js"></script>
+<script src="src/engine/input.js"></script>
+<script src="src/engine/audio.js"></script>
+<script src="src/engine/art_base.js"></script>
+<script src="src/engine/art_props.js"></script>
+<script src="src/engine/art_chars.js"></script>
+<script src="src/engine/map.js"></script>
+<script src="src/engine/fx.js"></script>
+<script src="src/engine/game.js"></script>
+<script src="src/engine/save.js"></script>
+<script src="src/engine/script.js"></script>
+<script src="src/engine/world.js"></script>
+<script src="src/engine/ui_notebook.js"></script>
+<script src="src/engine/ui_board.js"></script>
+<script src="src/engine/ui_people.js"></script>
+<script src="src/engine/ui_menu.js"></script>
+<script src="src/engine/ui_story.js"></script>
+
+<!-- 사건 데이터 -->
+<script src="src/data/characters.js"></script>
+<script src="src/data/common.js"></script>
+<script src="src/data/maps/town.js"></script>
+<script src="src/data/maps/realestate.js"></script>
+<script src="src/data/maps/police.js"></script>
+<script src="src/data/chapter1.js"></script>
+
+<!-- 시작 -->
+<script src="src/engine/main.js"></script>
+<script>
+  document.getElementById('boot').remove();
+  document.getElementById('screen').focus();
+  G.boot();
+</script>
+</body>
+</html>
